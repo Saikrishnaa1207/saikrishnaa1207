@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Sai Krishnaa V N 
 
-<!--
-**Saikrishnaa1207/saikrishnaa1207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year Electronics and Communication Engineering student at
+B.S. Abdur Rahman Crescent Institute of Science and Technology.
+I enjoy building things where hardware and software meet. I've worked on
+Quantum Key Distribution (BB84) using Qiskit, and taken part in the
+RIT and SIH hackathons.
 
-Here are some ideas to get you started:
+**Skills (basics):** Embedded C · Python · Verilog · MATLAB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Interests:** Embedded Systems · RF Communication · Quantum Communication · Aerospace
+
+📫 saikrishnaa1207@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/sai-krishnaa-v-n-42295431b
